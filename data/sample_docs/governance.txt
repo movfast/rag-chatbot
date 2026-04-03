@@ -1,0 +1,7 @@
+Space Colony Handbook — Governance
+
+The colony operates under a council-based democratic system. The Colony Council consists of 12 members serving 2-year terms, with decisions requiring a simple majority except emergency protocols (two-thirds vote).
+
+Resource allocation follows a needs-based priority system: life support and medical first, then food production, scientific research, and recreation.
+
+Communication with Earth operates on a 4-22 minute delay. The Communications Hub maintains continuous contact through a relay satellite network.
